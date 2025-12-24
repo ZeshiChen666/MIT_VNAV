@@ -1,0 +1,7 @@
+lab6
+/home/zc2033/vnav_ws/devel/.private/lab_6/cmake.lock /home/zc2033/vnav_ws/devel/./cmake.lock
+/home/zc2033/vnav_ws/devel/.private/lab_6/lib/libtracker_shim.so /home/zc2033/vnav_ws/devel/lib/libtracker_shim.so
+/home/zc2033/vnav_ws/devel/.private/lab_6/lib/pkgconfig/lab_6.pc /home/zc2033/vnav_ws/devel/lib/pkgconfig/lab_6.pc
+/home/zc2033/vnav_ws/devel/.private/lab_6/lib/lab_6/pose_estimation /home/zc2033/vnav_ws/devel/lib/lab_6/pose_estimation
+/home/zc2033/vnav_ws/devel/.private/lab_6/share/lab_6/cmake/lab_6Config.cmake /home/zc2033/vnav_ws/devel/share/lab_6/cmake/lab_6Config.cmake
+/home/zc2033/vnav_ws/devel/.private/lab_6/share/lab_6/cmake/lab_6Config-version.cmake /home/zc2033/vnav_ws/devel/share/lab_6/cmake/lab_6Config-version.cmake
